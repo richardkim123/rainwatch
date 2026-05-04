@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "rainwatch"
+version = "0.1.0"
+description = "Next-day precipitation probability from historical daily weather"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+  "pandas>=2.0.0",
+  "numpy>=1.24.0",
+  "scikit-learn>=1.3.0",
+  "streamlit>=1.28.0",
+  "requests>=2.31.0",
+  "plotly>=5.18.0",
+  "joblib>=1.3.0",
+  "folium>=0.15.0",
+  "streamlit-folium>=0.18.0",
+]
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["rainwatch*"]
