@@ -36,14 +36,6 @@ Use `--model logistic` for a linear baseline.
 streamlit run rainwatch/app.py
 ```
 
-## Method (resume-ready)
-
-- **Data**: daily aggregates; reproducible API pull.
-- **Target**: \(P(\text{rain tomorrow} \mid \text{features through today})\).
-- **Features**: same-day and lagged precipitation, 7-day mean precip, temperature bounds, weather code, wind, humidity, seasonal encoding.
-- **Validation**: last **20%** of dates as test (no random shuffle; avoids leakage).
-- **Metrics**: ROC-AUC, Brier score, log loss, reliability diagram data.
-
 ## Limits
 
 Short-horizon coastal weather is noisy; this project emphasizes **honest evaluation** and **probability calibration**, not trading advice.
